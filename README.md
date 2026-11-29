@@ -1,2 +1,2 @@
-# Vinay-Sandhyaa
+# Vinay-Sandhya
 Wedding Invitation
